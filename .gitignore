@@ -4,7 +4,7 @@
 !.env.example
 
 # what the labs write: your output, not the kit's
-reports/
+# reports/ is kept in this fork on purpose: it holds my lab outputs
 traces.jsonl
 *.traces.jsonl
 audit.jsonl
